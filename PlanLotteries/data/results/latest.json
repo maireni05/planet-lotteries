@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-28",
-  "updated_at": "2026-11-28T20:33:11Z",
+  "date": "2026-11-29",
+  "updated_at": "2026-11-29T01:37:30Z",
   "lotteries": [
     {
       "id": "powerball",
@@ -24,7 +24,7 @@
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/index.html",
-      "updated_at": "2026-11-28T20:33:13Z"
+      "updated_at": "2026-11-29T01:37:31Z"
     },
     {
       "id": "megamillions",
@@ -49,7 +49,7 @@
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/index.html",
-      "updated_at": "2026-11-28T20:33:13Z"
+      "updated_at": "2026-11-29T01:37:31Z"
     }
   ]
 }
