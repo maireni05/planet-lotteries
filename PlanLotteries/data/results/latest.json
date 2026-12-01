@@ -1,30 +1,30 @@
 {
-  "date": "2026-11-30",
-  "updated_at": "2026-11-30T21:20:46Z",
+  "date": "2026-12-01",
+  "updated_at": "2026-12-01T10:01:09Z",
   "lotteries": [
     {
       "id": "powerball",
       "country": "US",
       "state": "NATIONAL",
       "name": "Powerball",
-      "date": "2026-11-28",
+      "date": "2026-11-30",
       "numbers": [
         1,
-        25,
-        38,
-        44,
-        67,
-        2
+        4,
+        32,
+        51,
+        68,
+        23
       ],
       "extra": {
-        "powerplay": "3"
+        "powerplay": "2"
       },
       "jackpot": {
-        "amount": 48000000,
+        "amount": 60000000,
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/index.html",
-      "updated_at": "2026-11-30T21:20:47Z"
+      "updated_at": "2026-12-01T10:01:10Z"
     },
     {
       "id": "megamillions",
@@ -49,7 +49,7 @@
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/index.html",
-      "updated_at": "2026-11-30T21:20:47Z"
+      "updated_at": "2026-12-01T10:01:10Z"
     }
   ]
 }
