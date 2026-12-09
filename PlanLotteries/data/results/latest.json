@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "updated_at": "2026-12-08T19:58:14Z",
+  "date": "2026-12-09",
+  "updated_at": "2026-12-09T04:31:48Z",
   "lotteries": [
     {
       "id": "powerball",
@@ -24,21 +24,21 @@
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/index.html",
-      "updated_at": "2026-12-08T19:58:14Z"
+      "updated_at": "2026-12-09T04:31:49Z"
     },
     {
       "id": "megamillions",
       "country": "US",
       "state": "NATIONAL",
       "name": "Mega Millions",
-      "date": "2026-12-04",
+      "date": "2026-12-08",
       "numbers": [
-        10,
-        17,
-        23,
-        33,
-        49,
-        13
+        29,
+        32,
+        42,
+        45,
+        57,
+        15
       ],
       "extra": {
         "next_draw_date": "2026-12-08",
@@ -49,7 +49,7 @@
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/index.html",
-      "updated_at": "2026-12-08T19:58:15Z"
+      "updated_at": "2026-12-09T04:31:49Z"
     }
   ]
 }
