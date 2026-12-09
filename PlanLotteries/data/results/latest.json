@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "updated_at": "2026-12-09T04:31:48Z",
+  "updated_at": "2026-12-09T18:23:31Z",
   "lotteries": [
     {
       "id": "powerball",
@@ -24,7 +24,7 @@
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/index.html",
-      "updated_at": "2026-12-09T04:31:49Z"
+      "updated_at": "2026-12-09T18:23:32Z"
     },
     {
       "id": "megamillions",
@@ -41,15 +41,15 @@
         15
       ],
       "extra": {
-        "next_draw_date": "2026-12-08",
+        "next_draw_date": "2026-12-11",
         "multipliers_available": "2X, 3X, 4X, 5X or 10X"
       },
       "jackpot": {
-        "amount": 781000000,
+        "amount": 50000000,
         "currency": "USD"
       },
       "source": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/index.html",
-      "updated_at": "2026-12-09T04:31:49Z"
+      "updated_at": "2026-12-09T18:23:32Z"
     }
   ]
 }
