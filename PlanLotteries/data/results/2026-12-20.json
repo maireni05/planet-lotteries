@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "updated_at": "2026-12-20T00:15:39Z",
+  "lotteries": [
+    {
+      "id": "powerball",
+      "country": "US",
+      "state": "NATIONAL",
+      "name": "Powerball",
+      "date": "2026-12-16",
+      "numbers": [
+        1,
+        12,
+        15,
+        28,
+        67,
+        16
+      ],
+      "extra": {
+        "powerplay": "2"
+      },
+      "jackpot": {
+        "amount": 43000000,
+        "currency": "USD"
+      },
+      "source": "https://www.texaslottery.com/export/sites/lottery/Games/Powerball/index.html",
+      "updated_at": "2026-12-20T00:15:39Z"
+    },
+    {
+      "id": "megamillions",
+      "country": "US",
+      "state": "NATIONAL",
+      "name": "Mega Millions",
+      "date": "2026-12-18",
+      "numbers": [
+        17,
+        48,
+        50,
+        55,
+        70,
+        13
+      ],
+      "extra": {
+        "next_draw_date": "2026-12-22",
+        "multipliers_available": "2X, 3X, 4X, 5X or 10X"
+      },
+      "jackpot": {
+        "amount": 80000000,
+        "currency": "USD"
+      },
+      "source": "https://www.texaslottery.com/export/sites/lottery/Games/Mega_Millions/index.html",
+      "updated_at": "2026-12-20T00:15:39Z"
+    }
+  ]
+}
